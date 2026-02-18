@@ -28,8 +28,8 @@
   },
   "bundleDependencies": false,
   "dependencies": {
-    "semver": "5.1.0",
-    "xml2js": "~0.4.19"
+    "semver": "5.7.2",
+    "xml2js": "~0.6.2"
   },
   "deprecated": false,
   "description": "Cordova/Phonegap plugin to align various versions of the Android Support libraries specified by other plugins to a specific version",
